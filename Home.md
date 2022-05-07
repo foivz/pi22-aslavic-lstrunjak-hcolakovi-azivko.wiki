@@ -16,9 +16,8 @@ LinkBus je beginner-friendly aplikacija koja će ostvariti laganu kupnju ili rez
 
 1. Pregled autobusnih linija (registracija nije potrebna)
 2. Dodavanje autobusnih linija
-3. Rezervacija karata
-4. Kupnja karata
-5. Pregled korisničkog profila i povijesti putovanja
+3. Kupnja i rezervacija karata
+4. Pregled korisničkog profila i povijesti putovanja
 
 ***
 
@@ -30,6 +29,8 @@ Ispod se nalaze tehnologije i alati korišteni za ostvarenje projekta:
 * SourceTree
 * Microsoft Office Word
 * Visual Paradigm
+* Git
+* GitHub
 
 ## Sadržaj
 [1. Projektna dokumentacija](https://github.com/foivz/pi22-aslavic-lstrunjak-hcolakovi-azivko/wiki/Projektna-Dokumentacija)
