@@ -124,7 +124,7 @@ Kod izgleda aplikacije pazili smo da su neke forme izgledom već poznate od prij
 ## 3.3.2. Model podataka
 ## 3.3.3. Dijagram aktivnosti
 ## 3.3.4. Dijagram slijeda 
-
+![](https://ibb.co/YTYM5ph)
 ## 3.4. Profil korisnika
 ## 3.4.1. Dijagram klasa
 ## 3.4.2. Model podataka
