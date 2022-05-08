@@ -25,5 +25,9 @@ Andrija Živko       | Registracija <br> Profil korisnika <br> Rezervacija i kup
 
 ### 3.5. Ponuda naručitelju
 
+![](https://i.imgur.com/gz4Ncxe.png)
+
+![](https://i.imgur.com/TTAqnFE.png)
+
 ## 4. Izvješća o provedbi
 
