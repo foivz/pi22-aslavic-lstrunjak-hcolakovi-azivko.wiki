@@ -116,6 +116,7 @@ Kod izgleda aplikacije pazili smo da su neke forme izgledom već poznate od prij
 
 
 ## 3.2. Login
+Kod funkcionalnosti login korisnik unosi korisničko ime i lozinku te nakon toga pritisne gumb prijavi se. Aplikacija vrši provjeru unešenih podataka i na temelju toga korisniku vraća povratnu informaciju ukoliko su podaci krivi ili u slučaju kada su podaci točni otvara formu glavnog izbornika. Kroz ovu formu prolazi svak korisnik ili admin ukoliko želi ući u sustav i koristiti aplikaciju, to je obavezni korak i sigurnosna provjera. Podaci koje aplikacija provjerava su zapisani u bazi podataka.
 ## 3.2.1. Dijagram klasa
 ## 3.2.2. Model podataka
 ## 3.2.3. Dijagram aktivnosti
@@ -125,32 +126,40 @@ Kod izgleda aplikacije pazili smo da su neke forme izgledom već poznate od prij
 ## 3.2.4. Dijagram slijeda 
 
 ## 3.3. Registracija u sustav
+Registracija u sustav označava prijavu novog korisnika u sustav. Proces je koncipiran da korisnik unosi sve obavezne podatke računa kako bi se registrirao (ime, prezime, broj mobitela, korisničko ime i lozinka). Na temelju tih podataka aplikacija prvo provjerava jesi li podaci unešeni u ispravnom formatu te postoji li takav korisnik već u sustavu. Podatke o korisničkim računa s kojima provjerava vrijednosti unešene u textbox-ove vadi iz baze podataka. 
 ## 3.3.1. Dijagram klasa
 ## 3.3.2. Model podataka
 ## 3.3.3. Dijagram aktivnosti
 
 ![](https://i.imgur.com/cYxpvAO.png)
 
-## 3.3.4. Dijagram slijeda 
+## 3.3.4. Dijagram slijeda
+ 
 ## 3.4. Profil korisnika
+Profil korisnika je napravljen u smislu da korisnik vidi svoje podatke i ima mogućnost mijenjanja istih. Ima sliku profila koju može mijenjati i na njemu se nalazi povijest putovanja koja je detaljnije opisana u nastavku dokumentacije. Profilu može pristupiti korisnik koji se logirao te se nalazi na glavnom izborniku kao jedna od opcija. 
+
 ## 3.4.1. Dijagram klasa
 ## 3.4.2. Model podataka
 ## 3.4.3. Dijagram aktivnosti
 ## 3.4.4. Dijagram slijeda 
 
 ## 3.5. Pregled i filtriranje rasporeda vožnje 
+Pregled i filtriranje rasporeda linija je funkcionalnost koja korisniku omogučava pretraživanje autobusnih linija i filtriranje putovanja po datumu. Način na koji je to ostvareno je taj da se na glavnom izborniku nalaze 2 tekstualna prozora u koje korisnik unosi mjesto polazišta i mjesto odredišta. Event OnKeyPress će biti omogućen kako bi korisnik mogao brzo pretraživati.
 ## 3.5.1. Dijagram klasa
 ## 3.5.2. Model podataka
 ## 3.5.3. Dijagram aktivnosti
 ## 3.5.4. Dijagram slijeda 
 
 ## 3.6. Rezervacija i kupovina karte
+Funkcionalnost kupnje karte korisniku omogučava kupnju karte kako bi korisnik mogao putovati na željenu lokaciju. Korisnik mora biti ulogiran kako bi kupio kartu, neregistrirani korisnik može samo pregledavati linije ali ne i kupiti kartu. Trebao bi odabrati rutu kojom će putovati i nakon toga izabrati liniju. Imat će mogućnost odabira sjedala , povratne karte i/ili dodatne prtljage. Kada potvrdi sve unešene podatke, karta će mu se kreirati. Ta će karta biti samo za pregled kako bi korisnik mogao dobiti povratne informacije o konačnoj cijeni i donijeti odluku o kupnji karte. Ukoliko se korisnik odluči za kupnju karte morat će taj put platiti karticom.
+ 
 ## 3.6.1. Dijagram klasa
 ## 3.6.2. Model podataka
 ## 3.6.3. Dijagram aktivnosti
 ## 3.6.4. Dijagram slijeda 
 
 ## 3.7. Unos novih linija prijevoza
+Ovu funkcionalnost će imati samo administratori aplikacije. Njihove ovlasti su najveće pa će tako moći dodavati nove linije prijevoza ukoliko to bude potrebno. Opciju smo ograničili adminu tako da smo napravili dva različita glavna izbornika. Korisnik ima svoju ulogu i kada se on logira u aplikaciju ovisno koju ulogu ima otvorit će mu se određena forma. 
 ## 3.7.1. Dijagram klasa
 ## 3.7.2. Model podataka
 ## 3.7.3. Dijagram aktivnosti
