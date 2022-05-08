@@ -102,30 +102,36 @@ Kod izgleda aplikacije pazili smo da su neke forme izgledom već poznate od prij
 
 **Use-case dijagram Admina**
 
-![WhatsApp Image 2022-05-07 at 8 26 21 PM](https://user-images.githubusercontent.com/47536035/167267174-c9f17fb9-6cc0-4568-acbd-fcb285ce0a10.jpeg)
+![Registrirani_korisnik](https://user-images.githubusercontent.com/47536035/167301073-15ba90c0-115b-4e4f-91f5-4da37e11e81a.jpg)
+
 
 **Use-case dijagram Registriranog korisnika**
 
-![WhatsApp Image 2022-05-07 at 7 10 03 PM](https://user-images.githubusercontent.com/47536035/167267221-216d59f7-cdef-4e0f-94b0-fc76641eae99.jpeg)
+![regiregi](https://user-images.githubusercontent.com/47536035/167301081-83131721-8982-4c6e-8d77-7917d60edbcd.jpg)
 
 **Use-case dijagram Neregistriranog korisnika**
 
-![WhatsApp Image 2022-05-07 at 6 43 33 PM](https://user-images.githubusercontent.com/47536035/167267229-70df7a6c-21fb-4156-8dbb-c0071836f882.jpeg)
+![Neregistrirani_korisnik](https://user-images.githubusercontent.com/47536035/167301091-4f9e1084-5738-4d9f-a201-c1e9d033ee4c.jpg)
+
 
 
 ## 3.2. Login
 ## 3.2.1. Dijagram klasa
 ## 3.2.2. Model podataka
 ## 3.2.3. Dijagram aktivnosti
-![](https://ibb.co/YTYM5ph)
+
+![](https://i.ibb.co/6JVxKgF/Prijava.png)
+
 ## 3.2.4. Dijagram slijeda 
 
 ## 3.3. Registracija u sustav
 ## 3.3.1. Dijagram klasa
 ## 3.3.2. Model podataka
 ## 3.3.3. Dijagram aktivnosti
-## 3.3.4. Dijagram slijeda 
 
+![](https://i.imgur.com/cYxpvAO.png)
+
+## 3.3.4. Dijagram slijeda 
 ## 3.4. Profil korisnika
 ## 3.4.1. Dijagram klasa
 ## 3.4.2. Model podataka
