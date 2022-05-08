@@ -33,11 +33,11 @@ Admin ima najveću ovlast od svih uloga. On spada pod vlasnika aplikacije odnosn
 
 **Registrirani korisnik**
 
-Registrirani korisnik je korisnik koji može pregledavati linije, kupiti kartu, te koristiti aplikaciju kako je ona namijenjena za korisnike koji imaju kreiran račun. 
+Registrirani korisnik je korisnik koji može pregledavati linije, kupiti kartu, sortirati linije po polazištu, odredištu i datumu, te koristiti aplikaciju kako je ona namijenjena za korisnike koji imaju kreiran račun. Za korisnika koji ima kreiran račun omogućeno je i to da pregleda svoj profil te povijest karata koje je kupovao. 
 
 **Neregistrirani korisnik**
 
-Neregistrirani korisnik ima najmanje prava. On može pregledavati linije kako bi imao neku informaciju o polasku i cijeni karte ali kako bi kupio kartu i koristio funkcionalnosti aplikacije mora se registrirati. 
+Neregistrirani korisnik ima najmanje prava. On može pregledavati linije kako bi imao neku informaciju o polasku i cijeni karte ali kako bi kupio kartu i koristio funkcionalnosti aplikacije mora se registrirati. Osim pregleda linija omogućeno je da ponuđene linije sortira po polazištu ili odredištu kako bi imao olakšan pronalazk željene linije.
 
 ### 2.2.4. Ograničenja
 
