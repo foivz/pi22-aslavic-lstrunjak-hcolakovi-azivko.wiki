@@ -78,23 +78,23 @@ Kod izgleda aplikacije pazili smo da su neke forme izgledom već poznate od prij
 
 **Slika početnog zaslona**
 
-![image](https://user-images.githubusercontent.com/47536035/167263404-d0efcf50-de54-44c8-88b9-d0594138fb03.png)
+![image](https://user-images.githubusercontent.com/47536035/167315792-8939a4cb-0db3-4f89-82f0-be9c3cf1e0d6.png)
 
 **Forma glavnog sučelja**
 
-![image](https://user-images.githubusercontent.com/47536035/167263609-53e727a7-562b-49bb-92f6-dd9978496571.png)
+![image](https://user-images.githubusercontent.com/47536035/167315818-e01dba65-d58d-4fc9-b18a-d79c7cd79bf5.png)
 
 **Forma za kupovinu karte**
 
-![image](https://user-images.githubusercontent.com/47536035/167267476-6888c0e9-7398-496a-bf8f-7393becf6660.png)
+![image](https://user-images.githubusercontent.com/47536035/167315831-fefdfc28-68d6-437d-94a0-1c8caa85997c.png)
 
 **Forma za registraciju**
 
-![image](https://user-images.githubusercontent.com/47536035/167267505-6e0b0f76-c1b2-4832-ba72-fb4b5960d038.png)
+![image](https://user-images.githubusercontent.com/47536035/167315862-8171bed9-5160-4214-ac85-cb912622e115.png)
 
 **Forma za dodavanje nove linije**
 
-![image](https://user-images.githubusercontent.com/47536035/167267529-3f306a9e-39dc-474b-aeda-18d5c6d9c6b3.png)
+![image](https://user-images.githubusercontent.com/47536035/167315870-a280a0d5-f7c8-43eb-9dc9-aeabc1000a5f.png)
 
 # 3. Dizajn softverskog sustava
 
@@ -117,65 +117,103 @@ Kod izgleda aplikacije pazili smo da su neke forme izgledom već poznate od prij
 
 ## 3.2. Login
 Kod funkcionalnosti login korisnik unosi korisničko ime i lozinku te nakon toga pritisne gumb prijavi se. Aplikacija vrši provjeru unešenih podataka i na temelju toga korisniku vraća povratnu informaciju ukoliko su podaci krivi ili u slučaju kada su podaci točni otvara formu glavnog izbornika. Kroz ovu formu prolazi svak korisnik ili admin ukoliko želi ući u sustav i koristiti aplikaciju, to je obavezni korak i sigurnosna provjera. Podaci koje aplikacija provjerava su zapisani u bazi podataka.
+
 ## 3.2.1. Dijagram klasa
-## 3.2.2. Model podataka
-## 3.2.3. Dijagram aktivnosti
+
+![](https://i.imgur.com/Ndq1u4O.png)
+
+## 3.2.2. Dijagram aktivnosti
 
 ![](https://i.ibb.co/6JVxKgF/Prijava.png)
 
-## 3.2.4. Dijagram slijeda 
+## 3.2.3. Dijagram slijeda 
+
+![](https://i.imgur.com/cMr0aOc.jpg)
 
 ## 3.3. Registracija u sustav
 Registracija u sustav označava prijavu novog korisnika u sustav. Proces je koncipiran da korisnik unosi sve obavezne podatke računa kako bi se registrirao (ime, prezime, broj mobitela, korisničko ime i lozinka). Na temelju tih podataka aplikacija prvo provjerava jesi li podaci unešeni u ispravnom formatu te postoji li takav korisnik već u sustavu. Podatke o korisničkim računa s kojima provjerava vrijednosti unešene u textbox-ove vadi iz baze podataka. 
+
 ## 3.3.1. Dijagram klasa
-## 3.3.2. Model podataka
-## 3.3.3. Dijagram aktivnosti
+
+![](https://i.imgur.com/OQq4v5G.png)
+
+## 3.3.2. Dijagram aktivnosti
 
 ![](https://i.imgur.com/cYxpvAO.png)
 
-## 3.3.4. Dijagram slijeda
+## 3.3.3. Dijagram slijeda
+
+![](https://i.imgur.com/iBxmDW4.jpg)
  
 ## 3.4. Profil korisnika
 Profil korisnika je napravljen u smislu da korisnik vidi svoje podatke i ima mogućnost mijenjanja istih. Ima sliku profila koju može mijenjati i na njemu se nalazi povijest putovanja koja je detaljnije opisana u nastavku dokumentacije. Profilu može pristupiti korisnik koji se logirao te se nalazi na glavnom izborniku kao jedna od opcija. 
 
 ## 3.4.1. Dijagram klasa
-## 3.4.2. Model podataka
-## 3.4.3. Dijagram aktivnosti
-## 3.4.4. Dijagram slijeda 
+
+![](https://i.imgur.com/7KqYPYq.png)
+
+## 3.4.2. Dijagram aktivnosti
+
+![](https://i.imgur.com/RtSiG0M.png)
+
+## 3.4.3. Dijagram slijeda 
 
 ## 3.5. Pregled i filtriranje rasporeda vožnje 
 Pregled i filtriranje rasporeda linija je funkcionalnost koja korisniku omogučava pretraživanje autobusnih linija i filtriranje putovanja po datumu. Način na koji je to ostvareno je taj da se na glavnom izborniku nalaze 2 tekstualna prozora u koje korisnik unosi mjesto polazišta i mjesto odredišta. Event OnKeyPress će biti omogućen kako bi korisnik mogao brzo pretraživati.
+
 ## 3.5.1. Dijagram klasa
-## 3.5.2. Model podataka
-## 3.5.3. Dijagram aktivnosti
-## 3.5.4. Dijagram slijeda 
+
+![](https://i.imgur.com/2ii7OTF.png)
+
+## 3.5.2. Dijagram aktivnosti
+
+![](https://i.imgur.com/KCY2V5V.png)
+
+## 3.5.3. Dijagram slijeda 
 
 ## 3.6. Rezervacija i kupovina karte
 Funkcionalnost kupnje karte korisniku omogučava kupnju karte kako bi korisnik mogao putovati na željenu lokaciju. Korisnik mora biti ulogiran kako bi kupio kartu, neregistrirani korisnik može samo pregledavati linije ali ne i kupiti kartu. Trebao bi odabrati rutu kojom će putovati i nakon toga izabrati liniju. Imat će mogućnost odabira sjedala , povratne karte i/ili dodatne prtljage. Kada potvrdi sve unešene podatke, karta će mu se kreirati. Ta će karta biti samo za pregled kako bi korisnik mogao dobiti povratne informacije o konačnoj cijeni i donijeti odluku o kupnji karte. Ukoliko se korisnik odluči za kupnju karte morat će taj put platiti karticom.
  
 ## 3.6.1. Dijagram klasa
-## 3.6.2. Model podataka
-## 3.6.3. Dijagram aktivnosti
-## 3.6.4. Dijagram slijeda 
+
+![](https://i.imgur.com/ybH2cwG.png)
+
+## 3.6.2. Dijagram aktivnosti
+
+
+
+## 3.6.3. Dijagram slijeda 
 
 ## 3.7. Unos novih linija prijevoza
 Ovu funkcionalnost će imati samo administratori aplikacije. Njihove ovlasti su najveće pa će tako moći dodavati nove linije prijevoza ukoliko to bude potrebno. Opciju smo ograničili adminu tako da smo napravili dva različita glavna izbornika. Korisnik ima svoju ulogu i kada se on logira u aplikaciju ovisno koju ulogu ima otvorit će mu se određena forma. 
 ## 3.7.1. Dijagram klasa
-## 3.7.2. Model podataka
-## 3.7.3. Dijagram aktivnosti
-## 3.7.4. Dijagram slijeda 
+
+![](https://i.imgur.com/p1JFMj9.png)
+
+## 3.7.2. Dijagram aktivnosti
+
+![](https://i.imgur.com/gqGxkou.png)
+
+## 3.7.3. Dijagram slijeda 
 
 ## 3.8. Ograničenja
-## 3.8.1. Dijagram klasa
-## 3.8.2. Model podataka
-## 3.8.3. Dijagram aktivnosti
-## 3.8.4. Dijagram slijeda 
+Funkcionalnost ograničenja se odnosi na povratnoj informaciji korisnika u slučaju popunjenosti autobusa ili promjene nekih podatka u aplikaciji koje su vezane za njega.
 
 ## 3.9. Povijest putovanja
+Povijest putovanja čemo omogućiti kao funkcionalnost tako da korisnik može vidjeti sva prošla putovanja i podatke istih u slučaju potrebe za nekim od tih informacija. 
 ## 3.9.1. Dijagram klasa
-## 3.9.2. Model podataka
-## 3.9.3. Dijagram aktivnosti
-## 3.9.4. Dijagram slijeda 
+
+![](https://i.imgur.com/pG4y53e.png)
+
+## 3.9.2. Dijagram aktivnosti
+
+![](https://i.imgur.com/UrZwrrV.png)
+
+## 3.9.3. Dijagram slijeda 
+
+## 3.10. ER model
+
+![](https://i.imgur.com/8FqEY9V.png)
 
 # 4. Podaci o testiranju
 
