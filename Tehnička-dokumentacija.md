@@ -78,40 +78,31 @@ Kod izgleda aplikacije pazili smo da su neke forme izgledom već poznate od prij
 
 **Slika početnog zaslona**
 
-![image](https://user-images.githubusercontent.com/47536035/167315792-8939a4cb-0db3-4f89-82f0-be9c3cf1e0d6.png)
+![image](https://user-images.githubusercontent.com/47536035/177330830-c97f664e-73e0-4944-ab1b-dba562ae4528.png)
 
 **Forma glavnog sučelja**
 
-![image](https://user-images.githubusercontent.com/47536035/167315818-e01dba65-d58d-4fc9-b18a-d79c7cd79bf5.png)
+![image](https://user-images.githubusercontent.com/47536035/177331066-71abcb3f-bfad-4c83-9c58-c8f0f748a293.png)
 
 **Forma za kupovinu karte**
 
-![image](https://user-images.githubusercontent.com/47536035/167315831-fefdfc28-68d6-437d-94a0-1c8caa85997c.png)
+![image](https://user-images.githubusercontent.com/47536035/177331249-02e21c28-0300-4009-b001-bcd2870a890f.png)
 
 **Forma za registraciju**
 
-![image](https://user-images.githubusercontent.com/47536035/167315862-8171bed9-5160-4214-ac85-cb912622e115.png)
+![image](https://user-images.githubusercontent.com/47536035/177331315-fd60e774-71cd-425c-ac2c-3d66864c6002.png)
 
 **Forma za dodavanje nove linije**
 
-![image](https://user-images.githubusercontent.com/47536035/167315870-a280a0d5-f7c8-43eb-9dc9-aeabc1000a5f.png)
+![image](https://user-images.githubusercontent.com/47536035/177331390-9da61abe-ecd3-4e39-9fc6-0785d33d4647.png)
 
 # 3. Dizajn softverskog sustava
 
 ## 3.1. Use-case dijagrami
 
-**Use-case dijagram Admina**
+**Use-case dijagram**
 
-![Registrirani_korisnik](https://user-images.githubusercontent.com/47536035/167301073-15ba90c0-115b-4e4f-91f5-4da37e11e81a.jpg)
-
-
-**Use-case dijagram Registriranog korisnika**
-
-![regiregi](https://user-images.githubusercontent.com/47536035/167301081-83131721-8982-4c6e-8d77-7917d60edbcd.jpg)
-
-**Use-case dijagram Neregistriranog korisnika**
-
-![Neregistrirani_korisnik](https://user-images.githubusercontent.com/47536035/167301091-4f9e1084-5738-4d9f-a201-c1e9d033ee4c.jpg)
+![image](https://user-images.githubusercontent.com/47536035/177332157-99f58ef8-54de-4b19-b6a6-250b8120b531.png)
 
 
 
@@ -213,7 +204,7 @@ Povijest putovanja čemo omogućiti kao funkcionalnost tako da korisnik može vi
 
 ## 3.10. ER model
 
-![](https://i.imgur.com/8FqEY9V.png)
+![image](https://user-images.githubusercontent.com/47536035/177331841-bf3e1dc2-635b-4699-8427-85ae1960dcfa.png)
 
 # 4. Podaci o testiranju
 
