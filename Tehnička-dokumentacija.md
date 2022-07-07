@@ -107,19 +107,33 @@ Kod izgleda aplikacije pazili smo da su neke forme izgledom već poznate od prij
 
 
 ## 3.2. Login
-Kod funkcionalnosti login korisnik unosi korisničko ime i lozinku te nakon toga pritisne gumb prijavi se. Aplikacija vrši provjeru unešenih podataka i na temelju toga korisniku vraća povratnu informaciju ukoliko su podaci krivi ili u slučaju kada su podaci točni otvara formu glavnog izbornika. Kroz ovu formu prolazi svak korisnik ili admin ukoliko želi ući u sustav i koristiti aplikaciju, to je obavezni korak i sigurnosna provjera. Podaci koje aplikacija provjerava su zapisani u bazi podataka.
+Kod funkcionalnosti login korisnik unosi korisničko ime i lozinku te nakon toga pritisne gumb prijavi se. Aplikacija vrši provjeru unešenih podataka i na temelju toga korisniku vraća povratnu informaciju ukoliko su podaci krivi ili u slučaju kada su podaci točni otvara formu glavnog izbornika. Kroz ovu formu prolazi svaki korisnik ili admin ukoliko želi ući u sustav, koristiti aplikaciju i iskoristiti njen potencijal. To je obavezni korak kao i sigurnosna provjera. Podaci koje aplikacija provjerava su zapisani u bazi podataka. 
 
 ## 3.2.1. Dijagram klasa
 
-![](https://i.imgur.com/Ndq1u4O.png)
+![](https://i.imgur.com/ePC4sGL.jpg)
 
 ## 3.2.2. Dijagram aktivnosti
 
-![](https://i.ibb.co/6JVxKgF/Prijava.png)
+![](https://i.imgur.com/cLUnIFP.jpg)
 
 ## 3.2.3. Dijagram slijeda 
 
-![](https://i.imgur.com/cMr0aOc.jpg)
+![](https://i.imgur.com/BQsa1iK.jpg)
+
+## 3.2.4. Podatkovni skup
+
+Atribut| Tip podataka | Obavezni podatak (da/ne) 
+-------| ------------ | ----------------------- |
+korisnicko_ime | string | da
+lozinka | string | da
+
+Ukoliko korisnik pritisne gumb "Prijavi se" bez da je unio korisničko ime ili lozinku, tada će sustav ispisati poruku "Morate unijeti korisničko ime i lozinku". Također, ako korisnik unese potrebne podatke, međutim, pogriješi korisničko ime ili lozinku sustav će ispisati poruku "Korisničko ime ili lozinka nisu točni".
+
+## 3.2.5. Ekrani
+
+![](https://i.imgur.com/YaXlxz3.png)
+
 
 ## 3.3. Registracija u sustav
 Registracija u sustav označava prijavu novog korisnika u sustav. Proces je koncipiran da korisnik unosi sve obavezne podatke računa kako bi se registrirao (ime, prezime, broj mobitela, korisničko ime i lozinka). Na temelju tih podataka aplikacija prvo provjerava jesi li podaci unešeni u ispravnom formatu te postoji li takav korisnik već u sustavu. Podatke o korisničkim računa s kojima provjerava vrijednosti unešene u textbox-ove vadi iz baze podataka. 
@@ -149,18 +163,42 @@ Profil korisnika je napravljen u smislu da korisnik vidi svoje podatke i ima mog
 
 ## 3.4.3. Dijagram slijeda 
 
+
 ## 3.5. Pregled i filtriranje rasporeda vožnje 
-Pregled i filtriranje rasporeda linija je funkcionalnost koja korisniku omogučava pretraživanje autobusnih linija i filtriranje putovanja po datumu. Način na koji je to ostvareno je taj da se na glavnom izborniku nalaze 2 tekstualna prozora u koje korisnik unosi mjesto polazišta i mjesto odredišta. Event OnKeyPress će biti omogućen kako bi korisnik mogao brzo pretraživati.
+Pregled i filtriranje rasporeda linija je funkcionalnost koja korisniku omogućava prije svega pregled svih autobusnih linija, ali i pretraživanje autobusnih linija i filtriranje putovanja po datumu ili odredištu. Ovu funkcionalnost smo implementirali na nekoliko različitih načina. Naime, neregistrirani korisnik ima jedino mogućnost filtriranja linija po odredištu. To je implementirano uz pomoć OnKeyPress event-a kako bi se omogućilo korisniku da što brže pretražuje željena odredišta. Sličan način implementacije prisutan je i kod admina. Razlika je u tome što admin ima mogućnost filtriranja linija još i po polazištu, odredištu i datumu (vremenu) polaska autobusa za određenu liniju. Registrirani korisnik pak može filtrirati linije na dva načina. Prvi način je po polazištu i odredištu gdje je važno da se podudara ili polazište ili odredište, dok je drugi način na osnovu datuma polaska autobusa za neku liniju. Ovu funkcionalnost smo nadogradili sa opcijom da za određenu liniju možete pogledati njen detaljan opis, tj. nešto što nije prikazano u samom DataGridView-u.   
 
 ## 3.5.1. Dijagram klasa
 
-![](https://i.imgur.com/2ii7OTF.png)
+![](https://i.imgur.com/yr9iYEF.jpg)
 
 ## 3.5.2. Dijagram aktivnosti
 
-![](https://i.imgur.com/KCY2V5V.png)
+![](https://i.imgur.com/BbBwkIm.jpg)
 
-## 3.5.3. Dijagram slijeda 
+## 3.5.3. Podatkovni skup
+
+Atribut| Tip podataka | Algoritam | Obavezni podatak (da/ne) 
+-------| ------------ | --------- | -----------------------|
+broj_linije | string | - | da
+polaziste | string | - | da
+odrediste | string | - | da
+datum_i_vrijeme_polaska | string | - | da
+udaljenost | int | - | da
+autoprijevoznik | Autoprijevoznik | - | da
+broj_mjesta | int | - | da
+broj_slobodnih_mjesta | int | - | da
+cijena | double | cijena = udaljenost*0.7 | ne (računa se po kilometru)
+
+
+Popis linija u DataGridView-u napravljen je sa opcijom da su oni redovi, u kojima je vrijednost broja slobodnih mjesta jednak nuli, obojeni crvenom bojom. Ukoliko korisnik pritisne gumb "Prikaži detalje" bez da je odabrao liniju sustav prikazuje pogrešku "Morate odabrati liniju da biste vidjeli detalje". 
+
+## 3.5.4. Ekrani
+
+![](https://i.imgur.com/TH7DXYD.png)
+
+![](https://i.imgur.com/dvmBgGY.png)
+
+![](https://i.imgur.com/WnvUOZR.png)
 
 ## 3.6. Rezervacija i kupovina karte
 Funkcionalnost kupnje karte korisniku omogučava kupnju karte kako bi korisnik mogao putovati na željenu lokaciju. Korisnik mora biti ulogiran kako bi kupio kartu, neregistrirani korisnik može samo pregledavati linije ali ne i kupiti kartu. Trebao bi odabrati rutu kojom će putovati i nakon toga izabrati liniju. Imat će mogućnost odabira sjedala , povratne karte i/ili dodatne prtljage. Kada potvrdi sve unešene podatke, karta će mu se kreirati. Ta će karta biti samo za pregled kako bi korisnik mogao dobiti povratne informacije o konačnoj cijeni i donijeti odluku o kupnji karte. Ukoliko se korisnik odluči za kupnju karte morat će taj put platiti karticom.
@@ -171,24 +209,51 @@ Funkcionalnost kupnje karte korisniku omogučava kupnju karte kako bi korisnik m
 
 ## 3.6.2. Dijagram aktivnosti
 
-
-
-## 3.6.3. Dijagram slijeda 
-
 ## 3.7. Unos novih linija prijevoza
-Ovu funkcionalnost će imati samo administratori aplikacije. Njihove ovlasti su najveće pa će tako moći dodavati nove linije prijevoza ukoliko to bude potrebno. Opciju smo ograničili adminu tako da smo napravili dva različita glavna izbornika. Korisnik ima svoju ulogu i kada se on logira u aplikaciju ovisno koju ulogu ima otvorit će mu se određena forma. 
+Ovu funkcionalnost će imati samo administratori aplikacije. Njihove ovlasti su najveće pa će tako moći dodavati nove linije prijevoza ukoliko to bude potrebno. Ovu funkcionalnost smo implementirali tako što smo napravili dodatnu formu koju admin može otvoriti klikom na gumb "Dodaj liniju". Nakon što se forma uspješno učita, administrator mora popuniti sva polja kako bi uspješno dodao liniju. Ukoliko ne budu sva polja popunjena sustav će upozoriti admina kako mora popuniti sva polja. Ovu funkcionalnost dodatno smo poboljšali tako što smo za polazište i odredište zapravo kreirali comboBox u kojem su učitani razni gradovi kako bi se olakšao adminu pronalazak gradova. Osim toga, za opciju autoprijevoznika olakšali smo adminu posao tako što smo u comboBox učitali sve trenutne Autoprijevoznike iz baze podataka, te ćemo kroz kod onda to transformirati u id kako ne bi došlo do pogreške.
+
 ## 3.7.1. Dijagram klasa
 
-![](https://i.imgur.com/p1JFMj9.png)
+![](https://i.imgur.com/Nirgc0M.jpg)
 
 ## 3.7.2. Dijagram aktivnosti
 
-![](https://i.imgur.com/gqGxkou.png)
+![](https://i.imgur.com/MXP6vZu.jpg)
 
-## 3.7.3. Dijagram slijeda 
+## 3.7.3. Model podataka
+
+Atribut| Tip podataka | Algoritam | Obavezni podatak (da/ne) 
+-------| ------------ | --------- | -----------------------|
+broj_linije | string | - | da
+polaziste | string | - | da
+odrediste | string | - | da
+datum_i_vrijeme_polaska | string | - | da
+udaljenost | int | - | da
+autoprijevoznik | Autoprijevoznik | - | da
+broj_mjesta | int | - | da
+broj_slobodnih_mjesta | int | - | da
+
+Nakon što admin uspješno doda liniju sustav vrati povratnu informaciju u obliku "Uspješno ste kreirali liniju na relaciji {polaziste} - {odrediste}!", te se forma za dodavanje linije automatski zatvara i popis linija osvježava.
+
+## 3.7.4. Ekrani
+
+![](https://i.imgur.com/HxGeNPd.png)
 
 ## 3.8. Ograničenja
-Funkcionalnost ograničenja se odnosi na povratnoj informaciji korisnika u slučaju popunjenosti autobusa ili promjene nekih podatka u aplikaciji koje su vezane za njega.
+Funkcionalnost ograničenja se odnosi na povratnoj informaciji korisnika u slučaju popunjenosti autobusa ili nekih drugih nedozvoljenih radnji koje bi mogle prouzrokovati pad aplikacije. Ova funkcionalnost dolazi do izražaja kod kupovine/rezervacije karte. Naime, kao što je već poznato od prije, registrirani korisnik ima mogućnost kupiti kartu za one linije koje on želi ali pod uvjetom da za tu određenu liniju postoji slobodnih mjesta. Kako bismo korisnicima aplikacije olakšali samu kupovinu karte, na DataGridView-u su sve one linije koje više nemaju slobodnih mjesta obojene u crveno kako bi korisnik imao u vidu da za tu liniju ne može trenutno kupiti kartu. Međutim, ukoliko korisnik za tu liniju svejedno pokuša kupiti kartu sustav će prikazati poruku "Ne možete kupiti kartu za ovu liniju jer nema više slobodnih mjesta". Još neka od ograničenja jesu da kada se neregistrirani korisnik želi registrirati i prilikom registracije unese ono korisničko ime koje već postoji u bazi podataka, od sustava dobija povratnu poruku koja kaže "Unešeno korisničko ime je već zauzeto", te će korisnik morati to korisničko ime promijeniti ukoliko se želi registrirati. Također, jedno od ograničenja koje admin ima jeste da prilikom ažuriranja postojeće linije ni u kojem slučaju ne može postaviti da je broj slobodnih mjesta veći od ukupnog broja mjesta u nekom autobusu za određenu liniju. 
+
+## 3.8.1. Dijagram aktivnosti
+
+![](https://i.imgur.com/kwAGX3w.jpg)
+
+## 3.8.2. Ekrani
+
+![](https://i.imgur.com/gz3Fewe.png)
+
+![](https://i.imgur.com/5tVfIic.png)
+
+![](https://i.imgur.com/PGptwlk.png)
+
 
 ## 3.9. Povijest putovanja
 Povijest putovanja čemo omogućiti kao funkcionalnost tako da korisnik može vidjeti sva prošla putovanja i podatke istih u slučaju potrebe za nekim od tih informacija. 
