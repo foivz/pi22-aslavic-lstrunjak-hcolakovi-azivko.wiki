@@ -24,9 +24,10 @@ LinkBus je beginner-friendly aplikacija koja će ostvariti laganu kupnju ili rez
 ## Tehnologija i alati
 Ispod se nalaze tehnologije i alati korišteni za ostvarenje projekta: 
 * C#
-* MySQL
-* MySQL Workbench
-* SourceTree
+* .NET Framework
+* Microsoft SQL Server Management Studio
+* GitHub Desktop
+* Visual Studio 2022
 * Microsoft Office Word
 * Visual Paradigm
 * Git
