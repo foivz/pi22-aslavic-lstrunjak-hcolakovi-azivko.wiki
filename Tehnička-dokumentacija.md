@@ -101,11 +101,12 @@ Kod izgleda aplikacije pazili smo da su neke forme izgledom već poznate od prij
 
 ## 3.1. Use-case dijagrami
 
-**Use-case dijagram**
+**_Use-case dijagram_**
 
-![image](https://user-images.githubusercontent.com/47536035/177332157-99f58ef8-54de-4b19-b6a6-250b8120b531.png)
+U nastavku ćemo opisati slučaj korištenja sustava od strane neregistriranog i registriranog korisnika te admina. Naime, neregistrirani korisnik može aktivirati dva slučaja korištenja, a to su pregled linija i registracija u sustav. Pregled linija je slučaj korištenja koji je proširen njihovim filtriranjem te prikazom detaljnih informacija o određenoj liniji. Naime, neregistrirani korisnik će moći filtrirati sve postojeće linije po odredištu, te imati uvid u detaljne informacije za određenu liniju kao što su cijena regularne (obične) karte, kojem autoprijevozniku je dodijeljena, koliki je broj mjesta i slično.
+Korištenje sustava od strane registriranog korisnika i admina je jako slična, skoro pa identična, s tim da će admin moći raditi sve što i registrirani korisnik, te dodatno imati opciju manipuliranja linijama kao što je dodavanje nove linije, ažuriranje i brisanje postojeće linije. Svaki registrirani korisnik i admin će imati iste mogućnosti kao i neregistrirani korisnik, s jako važnim dodacima, a to su kupovina karte za određenu liniju, profil korisnika te će imati uvid u povijest svojih putovanja. Da bi korisnik mogao uspješno kupiti kartu, pregledati svoj profil i povijest putovanja, potrebna je prijava u sustav. I na kraju, kada je korisnik završio sa korištenjem sustava može aktivirati slučaj odjave korisnika.
 
-
+![image](https://i.imgur.com/5DBzGg8.jpg)
 
 ## 3.2. Login
 Kod funkcionalnosti login korisnik unosi korisničko ime i lozinku te nakon toga pritisne gumb prijavi se. Aplikacija vrši provjeru unešenih podataka i na temelju toga korisniku vraća povratnu informaciju ukoliko su podaci krivi ili u slučaju kada su podaci točni otvara formu glavnog izbornika. Kroz ovu formu prolazi svaki korisnik ili admin ukoliko želi ući u sustav, koristiti aplikaciju i iskoristiti njen potencijal. To je obavezni korak kao i sigurnosna provjera. Podaci koje aplikacija provjerava su zapisani u bazi podataka. 
