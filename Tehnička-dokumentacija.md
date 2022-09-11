@@ -51,13 +51,13 @@ Neregistrirani korisnik ima najmanje prava. On može pregledavati linije kako bi
 Oznaka | Naziv | Kratki opis | Odgovorni član tima
 ------ | ----- | ----------- | -------------------
 F01 | Login | Da bi se iskoristio maksimalni potencijal aplikacije potrebno se prijaviti (logirati). Prijaviti se mogu svi oni korisnici koji imaju kreiran račun. Prilikom prijave vrši se provjera ispravnosti podataka, te da li je korisnik uopće unio podatke. Podatke koje je potrebno unijeti su korisničko ime i lozinka. Ukoliko korisnik nije unio podatke a želi se prijaviti dobit će poruku od sustava kako mora popuniti sva polja. Nadalje, ukoliko korisnik unese podatke, no oni se ne budu podudarali sa onim u bazi podataka, korisnik će dobiti poruku od sustava kako korisničko ime ili lozinka nisu točni. I na kraju, ukoliko korisnik unese točne podatke onda je prijava uspješna i korisnik se redirektuje na početnu stranicu registriranog korisnika ili pak početnu stranicu admina u ovisnosti od uloge samog korisnika | Hasan Čolaković
-F02 | Registracija u sustav | Kako bi korisnik koristio aplikaciju potrebna je registracija. Podaci koje će biti potrebno unijeti su: Ime, Prezime, E-mail, Korisničko ime, Lozinka | Andrija Živko
-F03 | Profil korisnika | Pristupanje/kreiranje profila korisnika ili admina | Andrija Živko
+F02 | Registracija u sustav | Neregistrirani korisnik je ograničen sa korištenjem funkcija aplikacije te kako bi u potpunosti mogao kupiti kartu mora se registrirati. Do registracije se dolazi na "Guest" izborniku. Podaci koje korisnik mora unijeti prilikom registracije su ime, prezime, email, korisničko ime, lozinka te broj mobitela. Ako korisnik ne unese pravilno upisane podatke dobit će povratnu obavijest te na taj način može vrlo lako ispraviti grešku i registrirati se u sustav aplikacije. Isto tako će dobiti poruku ukoliko je korisnik s istim podacima već registriran | Andrija Živko
+F03 | Profil korisnika | Svaki registrirani korisnik ima svoj profil gdje može pristupiti svojim podacima i promijeniti ih. Kad se korisnik logira i nalazi se na glavnom izborniku može klikom na ikonu profila ili gumbom doći do svojeg profila. Tamo se nalazi njegova slike, kartki uvid u karte koje je kupio te njegovi podaci. Ukoliko želi promijeniti podatke može to napraviti. Ako su promijenjeni podaci u neodgovarajućem formatu aplikacija će obavijestiti korisnika te on može odustati ili ispraviti pogreške. Na profilu isto tako može vidjeti brojeve karata koje je kupio, svi ostali podaci o kartama se nalaze na povijesti karata. Uz sve to, korisnik može odabrati sliku sa računala i promijeniti je | Andrija Živko
 F04 | Pregled i filtriranje rasporeda vožnje | Jedna od najvažnijih funkcionalnosti ove aplikacije jeste upravo pregled i filtriranje rasporeda vožnje/linija. Zbog iznimne važnosti ova funkcionalnosti će biti omogućena svakom korisniku aplikacije, bez obzira da li je registriran ili ne. Ova funkcionalnost omogućava korisniku da ima uvid u sve linije, koje imaju naravno različito polazište, odredište, broj slobodnih mjesta i slično. Za svaku liniju korisnik ima i opciju detaljnijeg prikaza linije gdje će imati specificirane informacije kao što su koji je autoprijevoznik zadužen za tu liniju, koliki je broj mjesta u autobusu te cijena za regularnu kartu. Ono što je važno spomenuti jeste da ova funkcionalnost omogućava da korisniku stavi do znanja koje linije nemaju trenutno više slobodnih mjesta tako što su obojene u crveno kako korisnik ne bi planirao koristiti upravo tu liniju. I na kraju, kao šlag na tortu, korisniku je omogućeno i filtriranje linija kako bi što brže pronašao određeno odredište. Funkcionalnost filtriranja linija urađena je na nekoliko različitih načina. Jedna od njih jeste uz pomoć OnKeyPress event-a, dok su druge na osnovu polazišta, odredišta ili pak datuma i vremena polaska određenog autobusa za određenu liniju | Hasan Čolaković
-F05 | Rezervacija i kupovina karte | Odabir sjedala, rezervacija te kupovina karte za određenu liniju | Andrija Živko
+F05 | Kupovina karte i ispis računa | Kako bi korisnik koristio našu uslugu kupnje karte mora ručno ili filterima pronaći liniju kojom želi putovati. Tada može kupiti kartu i odabrati dodane opcije kod kupnje karte. Opcije koje su moguće su vrsta karte koja može biti regularna, studentska ili umirovljenička. Uz navedene opcije korisnik može odabrati želi li kupiti povratnu kartu ili prenositi dodatnu prtljagu. U svakom koraku korisniku je ispisana cijena karte kako bi on mogao odabrati opciju koja njemu odgovara. Ukoliko korisnik želi u ovom koraku promijeniti liniju može to naprav iti odabirom na opciju "Odaberi drugu liniju". Kupnjom karte se korisnika obavještava o uspjehu kupnje same karte te mu se prikazuje račun kojeg on može ispisati ukoliko je to potrebno. Svoju kartu tada može pronaći na svojem profilu ili na povijesti putovanja | Andrija Živko
 F06 | Unos novih linija prijevoza | Unos novih linija prijevoza je funkcionalnost koju jedino imaju admini aplikacije. Kroz ovu funkcionalnost dodatno se dodaje fleksibilnost aplikaciji tako što se može upravljati i samim linijama koje su ključne za ovu aplikaciju. Prilikom kreiranja nove linije admin će imati zasebnu formu kao i nekoliko drugih olakšavajućih stvari. Npr. prilikom definiranja polazišta i odredišta linije, umjesto ručnog unošenja gradova, admin će moći uz pomoć comboBox-ova odabrati grad za polazište i odredište te na taj način ubrzati sami proces kreiranja nove linije. Osim toga, kod definiranja autoprijevoznika za tu liniju, admin neće morati brinuti o tome da li je unio dobar ID, nego će imati popis svih autoprijevoznika u tom trenutku te će se za ispravno dodjeljivanje tog autoprijevoznika njegovom ID-u pobrinuti programski kod u pozadini | Hasan Čolaković
 F07 | Ograničenja | Još jedna jako važna funkcionalnost ove aplikacije jesu ograničenja koja dižu rejting aplikacije kao i zadovoljstvo korisnika. Potreba za jednom ovakvom funkcionalnošću je i više nego važna iz mnogo razloga. Sa ograničenjima mi poboljšavamo korisničko iskustvo, edukujemo korisnika o pravilima korištenja aplikacije kroz povratnu poruku te na kraju, ali ništa manje važno, sprječavamo rušenje aplikacije usljed nepravilnog korištenja iste. Naime, kao najbolji primjer možemo navesti da kada korisnik želi kupiti kartu za određenu liniju, međutim, za tu liniju su već popunjena sva slobodna mjesta, te korisnik bez obzira na to odluči pokušati kupiti kartu za liniju. Inače, dogodilo bi se rušenje aplikacije, međutim, sa ovom funkcionalnošću mi smo spriječili da se nešto takvo dogodi jer smo unaprijed predvidjeli da bi se nešto takvo moglo dogoditi. Na kraju, korisnik koji pokuša kupiti kartu za koju nema više slobodnih mjesta dobit će povratnu poruku iz koje može naučiti i samo funkcioniranje aplikacije. No, naravno, to nisu sva ograničenja koja ova aplikacija posjeduje. Ova aplikacija neće dozvoliti korisniku da se registrira sa onim korisničkim imenom koje je već u bazi podataka, admin neće moći kod ažuriranja postojećih linija slučajno ili namjerno staviti da je broj slobodnih mjesta veći od ukupnog broja mjesta u autobusu i slično | Hasan Čolaković
-F08 | Povijest putovanja | Mogućnost pregleda prošlih putovanja | Andrija Živko
+F08 | Povijest putovanja | Kod kupnje karte korisnik ima mogućnost uvida u sva putovanja. Ta funkcionalnost se nalazi na profilu korisnika prilikom odabira opcije "Prikaži karte". Na formi povijesti putovanja se nalaze svi detalji o kartama koje je korisnik kupio i one služe kao dokaz o kupnji karte. Svaki puta kada korisnik kupuje novu kartu, ovdje se genereira ista karta za budući pregled. | Andrija Živko
 
 ## 2.4. Nefunkcionalni zahtjevi
 | Nefunkcionalni zahtjev      | Opis                               |
@@ -79,23 +79,49 @@ Kod izgleda aplikacije pazili smo da su neke forme izgledom već poznate od prij
 
 **Slika početnog zaslona**
 
-![image](https://user-images.githubusercontent.com/47536035/177330830-c97f664e-73e0-4944-ab1b-dba562ae4528.png)
+![](https://i.imgur.com/ku6ljRi.png)
+
+***
 
 **Forma glavnog sučelja**
 
-![image](https://user-images.githubusercontent.com/47536035/177331066-71abcb3f-bfad-4c83-9c58-c8f0f748a293.png)
+![](https://i.imgur.com/krYSuCA.png)
+
+***
 
 **Forma za kupovinu karte**
 
-![image](https://user-images.githubusercontent.com/47536035/177331249-02e21c28-0300-4009-b001-bcd2870a890f.png)
+![](https://i.imgur.com/mTYE9rj.png)
+
+***
 
 **Forma za registraciju**
 
-![image](https://user-images.githubusercontent.com/47536035/177331315-fd60e774-71cd-425c-ac2c-3d66864c6002.png)
+![](https://i.imgur.com/WKzkptu.png)
+
+***
 
 **Forma za dodavanje nove linije**
 
 ![image](https://user-images.githubusercontent.com/47536035/177331390-9da61abe-ecd3-4e39-9fc6-0785d33d4647.png)
+
+***
+
+**Forma profila korisnika**
+
+![](https://i.imgur.com/rz8839i.png)
+
+***
+
+**Forma povijesti putovanja**
+
+![](https://i.imgur.com/HoePXHP.png)
+
+***
+
+**Račun karte**
+
+![](https://i.imgur.com/hQouOQo.png)
 
 # 3. Dizajn softverskog sustava
 
@@ -142,11 +168,11 @@ Registracija u sustav označava prijavu novog korisnika u sustav. Proces je konc
 
 ## 3.3.1. Dijagram klasa
 
-![](https://i.imgur.com/OQq4v5G.png)
+![](https://i.imgur.com/YcUGotO.png)
 
 ## 3.3.2. Dijagram aktivnosti
 
-![](https://i.imgur.com/cYxpvAO.png)
+![](https://i.imgur.com/NkZo2PZ.png)
 
 ## 3.3.3. Dijagram slijeda
 
@@ -157,11 +183,11 @@ Profil korisnika je napravljen u smislu da korisnik vidi svoje podatke i ima mog
 
 ## 3.4.1. Dijagram klasa
 
-![](https://i.imgur.com/7KqYPYq.png)
+![](https://i.imgur.com/YtMGZh8.png)
 
 ## 3.4.2. Dijagram aktivnosti
 
-![](https://i.imgur.com/RtSiG0M.png)
+![](https://i.imgur.com/ahR5SWU.png)
 
 ## 3.4.3. Dijagram slijeda 
 
@@ -207,9 +233,11 @@ Funkcionalnost kupnje karte korisniku omogučava kupnju karte kako bi korisnik m
  
 ## 3.6.1. Dijagram klasa
 
-![](https://i.imgur.com/ybH2cwG.png)
+![](https://i.imgur.com/0iyBJ9q.png)
 
 ## 3.6.2. Dijagram aktivnosti
+
+![](https://i.imgur.com/hBPwLEk.png)
 
 ## 3.7. Unos novih linija prijevoza
 Ovu funkcionalnost će imati samo administratori aplikacije. Njihove ovlasti su najveće pa će tako moći dodavati nove linije prijevoza ukoliko to bude potrebno. Ovu funkcionalnost smo implementirali tako što smo napravili dodatnu formu koju admin može otvoriti klikom na gumb "Dodaj liniju". Nakon što se forma uspješno učita, administrator mora popuniti sva polja kako bi uspješno dodao liniju. Ukoliko ne budu sva polja popunjena sustav će upozoriti admina kako mora popuniti sva polja. Ovu funkcionalnost dodatno smo poboljšali tako što smo za polazište i odredište zapravo kreirali comboBox u kojem su učitani razni gradovi kako bi se olakšao adminu pronalazak gradova. Osim toga, za opciju autoprijevoznika olakšali smo adminu posao tako što smo u comboBox učitali sve trenutne Autoprijevoznike iz baze podataka, te ćemo kroz kod onda to transformirati u id kako ne bi došlo do pogreške.
@@ -261,11 +289,11 @@ Funkcionalnost ograničenja se odnosi na povratnoj informaciji korisnika u sluč
 Povijest putovanja čemo omogućiti kao funkcionalnost tako da korisnik može vidjeti sva prošla putovanja i podatke istih u slučaju potrebe za nekim od tih informacija. 
 ## 3.9.1. Dijagram klasa
 
-![](https://i.imgur.com/pG4y53e.png)
+![](https://i.imgur.com/vNZNUBQ.png)
 
 ## 3.9.2. Dijagram aktivnosti
 
-![](https://i.imgur.com/UrZwrrV.png)
+![](https://i.imgur.com/tVe1for.png)
 
 ## 3.9.3. Dijagram slijeda 
 
