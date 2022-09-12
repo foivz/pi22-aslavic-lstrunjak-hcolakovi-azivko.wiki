@@ -176,8 +176,25 @@ Registracija u sustav označava prijavu novog korisnika u sustav. Proces je konc
 
 ## 3.3.3. Dijagram slijeda
 
-![](https://i.imgur.com/iBxmDW4.jpg)
- 
+![](https://i.imgur.com/saqjDki.png)
+
+## Ekrani
+
+**Ogranicenja kod registracije**
+
+![](https://i.imgur.com/6Mb5zJ7.png)
+
+## Podatkovni skup
+
+Atribut| Tip podataka | Obavezni podatak (da/ne) 
+-------| ------------ | ----------------------- |
+ime | string | da
+prezime | string | da
+email | string | da
+korisnicko_ime | string | da
+lozinka | string | da
+broj_mobitela | string | da
+
 ## 3.4. Profil korisnika
 Profil korisnika je napravljen u smislu da korisnik vidi svoje podatke i ima mogućnost mijenjanja istih. Ima sliku profila koju može mijenjati i na njemu se nalazi povijest putovanja koja je detaljnije opisana u nastavku dokumentacije. Profilu može pristupiti korisnik koji se logirao te se nalazi na glavnom izborniku kao jedna od opcija. 
 
@@ -191,6 +208,17 @@ Profil korisnika je napravljen u smislu da korisnik vidi svoje podatke i ima mog
 
 ## 3.4.3. Dijagram slijeda 
 
+![](https://i.imgur.com/dKuKRCe.png)
+
+## Podatkovni skup
+
+Atribut| Tip podataka | Obavezni podatak (da/ne) 
+-------| ------------ | ----------------------- |
+ime | string | da
+prezime | string | da
+email | string | da
+broj_mobitela | string | da
+karta | Karta | ne (dohvaća se iz baze)
 
 ## 3.5. Pregled i filtriranje rasporeda vožnje 
 Pregled i filtriranje rasporeda linija je funkcionalnost koja korisniku omogućava prije svega pregled svih autobusnih linija, ali i pretraživanje autobusnih linija i filtriranje putovanja po datumu ili odredištu. Ovu funkcionalnost smo implementirali na nekoliko različitih načina. Naime, neregistrirani korisnik ima jedino mogućnost filtriranja linija po odredištu. To je implementirano uz pomoć OnKeyPress event-a kako bi se omogućilo korisniku da što brže pretražuje željena odredišta. Sličan način implementacije prisutan je i kod admina. Razlika je u tome što admin ima mogućnost filtriranja linija još i po polazištu, odredištu i datumu (vremenu) polaska autobusa za određenu liniju. Registrirani korisnik pak može filtrirati linije na dva načina. Prvi način je po polazištu i odredištu gdje je važno da se podudara ili polazište ili odredište, dok je drugi način na osnovu datuma polaska autobusa za neku liniju. Ovu funkcionalnost smo nadogradili sa opcijom da za određenu liniju možete pogledati njen detaljan opis, tj. nešto što nije prikazano u samom DataGridView-u.   
@@ -229,7 +257,7 @@ Popis linija u DataGridView-u napravljen je sa opcijom da su oni redovi, u kojim
 ![](https://i.imgur.com/WnvUOZR.png)
 
 ## 3.6. Rezervacija i kupovina karte
-Funkcionalnost kupnje karte korisniku omogučava kupnju karte kako bi korisnik mogao putovati na željenu lokaciju. Korisnik mora biti ulogiran kako bi kupio kartu, neregistrirani korisnik može samo pregledavati linije ali ne i kupiti kartu. Trebao bi odabrati rutu kojom će putovati i nakon toga izabrati liniju. Imat će mogućnost odabira sjedala , povratne karte i/ili dodatne prtljage. Kada potvrdi sve unešene podatke, karta će mu se kreirati. Ta će karta biti samo za pregled kako bi korisnik mogao dobiti povratne informacije o konačnoj cijeni i donijeti odluku o kupnji karte. Ukoliko se korisnik odluči za kupnju karte morat će taj put platiti karticom.
+Funkcionalnost kupnje karte korisniku omogučava kupnju karte kako bi korisnik mogao putovati na željenu lokaciju. Korisnik mora biti ulogiran kako bi kupio kartu, neregistrirani korisnik može samo pregledavati linije ali ne i kupiti kartu. Trebao bi odabrati rutu kojom će putovati i nakon toga izabrati liniju. Imat će mogućnost odabira vrste karte te povratne karte i/ili dodatne prtljage. Kako korisnik odabire podatke, cijena se mijenja i tako korisnik može odabrati njemu najpovoljniju opciju. Kada je korisnik zadovoljan s kartom koju je odabrao može jednim klikom potvrditi kupnju karte. Aplikacija tada obavještava korisnika o kupnji karte i ispisuje mu račun koji on može koristiti kao dokaz o kupnji iil za neke druge svrhe. Račun korisnik može isprintati ili ga spremiti, a najkorisniji dokaz o kupnji karte se nalazi na njegovom profilu spremljen kod opcije prikaz svih karata.
  
 ## 3.6.1. Dijagram klasa
 
@@ -238,6 +266,23 @@ Funkcionalnost kupnje karte korisniku omogučava kupnju karte kako bi korisnik m
 ## 3.6.2. Dijagram aktivnosti
 
 ![](https://i.imgur.com/hBPwLEk.png)
+
+## Podatkovni skup
+
+Atribut| Tip podataka | Obavezni podatak (da/ne) 
+-------| ------------ | ----------------------- |
+polazište | string | da
+odredište | string | da
+udaljenost | int | da
+autoprijevoznik | Autoprijevoznik | da
+povratna | bool | da
+prtljaga | bool | da
+linija_id | int | da
+korisnik_id | int | da
+vrsta_karte | string | da
+datum_i_vrijeme_rezervacije | DateTime | da (generira se)
+cijena | int | da (računa se po formuli)
+
 
 ## 3.7. Unos novih linija prijevoza
 Ovu funkcionalnost će imati samo administratori aplikacije. Njihove ovlasti su najveće pa će tako moći dodavati nove linije prijevoza ukoliko to bude potrebno. Ovu funkcionalnost smo implementirali tako što smo napravili dodatnu formu koju admin može otvoriti klikom na gumb "Dodaj liniju". Nakon što se forma uspješno učita, administrator mora popuniti sva polja kako bi uspješno dodao liniju. Ukoliko ne budu sva polja popunjena sustav će upozoriti admina kako mora popuniti sva polja. Ovu funkcionalnost dodatno smo poboljšali tako što smo za polazište i odredište zapravo kreirali comboBox u kojem su učitani razni gradovi kako bi se olakšao adminu pronalazak gradova. Osim toga, za opciju autoprijevoznika olakšali smo adminu posao tako što smo u comboBox učitali sve trenutne Autoprijevoznike iz baze podataka, te ćemo kroz kod onda to transformirati u id kako ne bi došlo do pogreške.
@@ -286,7 +331,8 @@ Funkcionalnost ograničenja se odnosi na povratnoj informaciji korisnika u sluč
 
 
 ## 3.9. Povijest putovanja
-Povijest putovanja čemo omogućiti kao funkcionalnost tako da korisnik može vidjeti sva prošla putovanja i podatke istih u slučaju potrebe za nekim od tih informacija. 
+Kako bi korisniku dali mogućnost da vidji sva svoja putovanja odnosno sve svoje karte koje je kupio na aplikaciji izradili smo ovu funkciju. Prilikom dolaska na profil, korisnik može vidjeti sve karte odnsno brojeve karti koje je kupio, no ako želi pregledati svaku kartu detaljno, može to odraditi odabirom prikaza svih karti.
+
 ## 3.9.1. Dijagram klasa
 
 ![](https://i.imgur.com/vNZNUBQ.png)
@@ -297,15 +343,18 @@ Povijest putovanja čemo omogućiti kao funkcionalnost tako da korisnik može vi
 
 ## 3.9.3. Dijagram slijeda 
 
+## Podatkovni skup
+
+UCputovanja je user control koji je napravljen da izgleda kao karta kako bi korisnik vizualno lakše prepoznao izgled svojih karata i pročitao sve informacije o pojedinoj karti.
+
+Atribut| Tip podataka | Obavezni podatak (da/ne) 
+-------| ------------ | ----------------------- |
+putovanje | UCputovanja | da
+
 ## 3.10. ER model
 
 ![image](https://user-images.githubusercontent.com/47536035/177331841-bf3e1dc2-635b-4699-8427-85ae1960dcfa.png)
 
-# 4. Podaci o testiranju
-
-# 5. Podešavanje razvojne okoline
-
-# 6. Uvođenje programa u rad
 
 
 
