@@ -39,13 +39,6 @@ Registrirani korisnik je korisnik koji može pregledavati linije, kupiti kartu, 
 
 Neregistrirani korisnik ima najmanje prava. On može pregledavati linije kako bi imao neku informaciju o polasku i cijeni karte ali kako bi kupio kartu i koristio funkcionalnosti aplikacije mora se registrirati. Osim pregleda linija omogućeno je da ponuđene linije sortira po polazištu ili odredištu kako bi imao olakšan pronalazk željene linije.
 
-### 2.2.4. Ograničenja
-
-### 2.2.5. Pretpostavke i ovisnosti
-
-### 2.2.6. Ostalo
-
-
 ## 2.3. Funkcionalni zahtjevi
 
 Oznaka | Naziv | Kratki opis | Odgovorni član tima
@@ -168,23 +161,23 @@ Registracija u sustav označava prijavu novog korisnika u sustav. Proces je konc
 
 ## 3.3.1. Dijagram klasa
 
-![](https://i.imgur.com/YcUGotO.png)
+![](https://i.imgur.com/un8eaDb.png)
 
 ## 3.3.2. Dijagram aktivnosti
 
-![](https://i.imgur.com/NkZo2PZ.png)
+![](https://i.imgur.com/qaNHYzl.png)
 
 ## 3.3.3. Dijagram slijeda
 
 ![](https://i.imgur.com/saqjDki.png)
 
-## Ekrani
+## 3.3.4. Ekrani
 
 **Ogranicenja kod registracije**
 
 ![](https://i.imgur.com/6Mb5zJ7.png)
 
-## Podatkovni skup
+## 3.3.5. Podatkovni skup
 
 Atribut| Tip podataka | Obavezni podatak (da/ne) 
 -------| ------------ | ----------------------- |
@@ -208,9 +201,9 @@ Profil korisnika je napravljen u smislu da korisnik vidi svoje podatke i ima mog
 
 ## 3.4.3. Dijagram slijeda 
 
-![](https://i.imgur.com/dKuKRCe.png)
+![](https://i.imgur.com/kdYAghQ.png)
 
-## Podatkovni skup
+## 3.4.4. Podatkovni skup
 
 Atribut| Tip podataka | Obavezni podatak (da/ne) 
 -------| ------------ | ----------------------- |
@@ -265,9 +258,11 @@ Funkcionalnost kupnje karte korisniku omogučava kupnju karte kako bi korisnik m
 
 ## 3.6.2. Dijagram aktivnosti
 
-![](https://i.imgur.com/hBPwLEk.png)
+![](https://i.imgur.com/6L5CPlw.png)
 
-## Podatkovni skup
+## 3.6.3. Dijagram slijeda
+
+## 3.6.4. Podatkovni skup
 
 Atribut| Tip podataka | Obavezni podatak (da/ne) 
 -------| ------------ | ----------------------- |
@@ -343,7 +338,7 @@ Kako bi korisniku dali mogućnost da vidji sva svoja putovanja odnosno sve svoje
 
 ## 3.9.3. Dijagram slijeda 
 
-## Podatkovni skup
+## 3.9.4. Podatkovni skup
 
 UCputovanja je user control koji je napravljen da izgleda kao karta kako bi korisnik vizualno lakše prepoznao izgled svojih karata i pročitao sve informacije o pojedinoj karti.
 
