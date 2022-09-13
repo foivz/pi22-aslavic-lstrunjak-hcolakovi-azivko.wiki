@@ -157,7 +157,7 @@ Ukoliko korisnik pritisne gumb "Prijavi se" bez da je unio korisničko ime ili l
 
 
 ## 3.3. Registracija u sustav
-Registracija u sustav označava prijavu novog korisnika u sustav. Proces je koncipiran da korisnik unosi sve obavezne podatke računa kako bi se registrirao (ime, prezime, broj mobitela, korisničko ime i lozinka). Na temelju tih podataka aplikacija prvo provjerava jesi li podaci unešeni u ispravnom formatu te postoji li takav korisnik već u sustavu. Podatke o korisničkim računa s kojima provjerava vrijednosti unešene u textbox-ove vadi iz baze podataka. 
+Registracija u sustav označava prijavu novog korisnika u sustav. Proces je koncipiran da korisnik unosi sve obavezne podatke računa kako bi se registrirao (ime, prezime, broj mobitela, email, korisničko ime i lozinka). Na temelju tih podataka aplikacija prvo provjerava jesi li podaci unešeni u ispravnom formatu te postoji li takav korisnik već u sustavu. Podatke o korisničkim računa s kojima provjerava vrijednosti unešene u textbox-ove vadi iz baze podataka. 
 
 ## 3.3.1. Dijagram klasa
 
@@ -337,6 +337,8 @@ Kako bi korisniku dali mogućnost da vidji sva svoja putovanja odnosno sve svoje
 ![](https://i.imgur.com/tVe1for.png)
 
 ## 3.9.3. Dijagram slijeda 
+
+![](https://i.imgur.com/V06umNz.png)
 
 ## 3.9.4. Podatkovni skup
 
